@@ -4,7 +4,7 @@ function Navigation() {
             <nav class="flex bg-customwhite flex-wrap items-center justify-between p-4">
                 <div class="lg:order-1 w-auto lg:w-1/3 lg:text-left">
                     <p class="invisible lg:visible uppercase text-2xl lg:ml-60 text-black font-semibold font-heading font-formula">
-                        Lachlan Teale
+                        Bradley McGrath
                     </p>
                 </div>
                 {/* <div class="block lg:hidden">

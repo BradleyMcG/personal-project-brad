@@ -1,20 +1,17 @@
-import fun_image from './images/800x450.webp'
-import fun_image_2 from './images/1400x1000.webp'
+import fun_image_2 from './images/iJonEttg.jpg'
+import fun_image_3 from './images/lYwSYR0r.jpg'
 
 function Biography() {
   return (
-    <div id="about" className="Biography" class="2xl:mx-80 xl:mx-60 lg:mx-40 mx-10 md:mt-24 mt-12 pt-12">
-        <h2 class="text-black lg:text-9xl text-6xl w-full font-formula">BIOGRAPHY</h2>
-        <div class="w-full md:grid md:grid-cols-5 md:grid-rows-1 md:auto-cols-min mt-10">
-            <p class="md:col-start-4 md:col-span-2 md:row-start-1 text-left lg:ml-32 md:ml-16 md:my-auto text-base md:text-xl mb-10 font-tt-demibold">Engineer. Adventurer. Founder. Visionary. <br/> Lachlan Teale’s fanatical lifestyle is only matched by his abilities as a programmer.</p>
-            <div class="md:col-start-1 md:col-span-3 md:row-start-1">
-                <img class="" src={fun_image} alt=""/>
-            </div>
+    <div id="about" className="Biography" class="2xl:mx-80 xl:mx-60 lg:mx-40 mx-10 mt-8 md:mt-16 pt-12">
+        <h2 class="text-black lg:text-9xl text-6xl w-full font-formula">ABOUT</h2>
+        <div class="w-full md:grid md:grid-cols-2 md:grid-rows-1 md:auto-cols-min mt-10 gap-8 items-center">
+          <img class="w-full max-w-2xl h-auto object-cover object-center rounded-sm" src={fun_image_2} alt="Bradley hiking at a cliff lookout"/>
+          <p class="md:text-2xl text-lg leading-relaxed md:ml-8 lg:ml-16 md:mr-4 xl:mr-24 md:w-auto font-tt-demibold">Software engineer focused on practical delivery, reliable systems, and clean user experiences. I enjoy shipping features that solve real business problems and improve day-to-day workflows.</p>
         </div>
-        <div class="w-full md:grid md:grid-cols-2 md:grid-rows-1 md:auto-cols-min md:mt-16 mt-12">
-            <img class="md:object-fit md:col-start-2 md:row-start-1 md:w-auto float-left w-1/2 mr-5 mb-5" src={fun_image_2} alt=""/>
-            <p class="md:col-start-1 md:row-start-1 md:text-xl text-base md:ml-16 xl:mt-32 lg:mt-24 md:mt-16 xl:mr-32 lg:mr-24 md:mr-16 md:w-auto font-tt-demibold">Lachlan Teale applies his skills to solving complicated problems through the lens of Software Engineer and an Entrepreneur. <br/><br/>With experience as a Machine Learning Engineer, Data Scientist, Analytics Team Lead and Co-founder, Lachlan's led large cross-functional teams for organisations in Mining, Healthcare and Finance.</p>
-            {/* <a href="bio" class="bio underline text-base hover:text-ironmanred col-start-1 row-start-1 ml-16 mt-auto mb-16 mr-20">Read a more in-depth background</a> */}
+        <div class="w-full md:grid md:grid-cols-2 md:grid-rows-1 md:auto-cols-min md:mt-16 mt-12 gap-8 items-center">
+          <p class="md:text-2xl text-lg leading-relaxed md:ml-4 lg:ml-16 md:mr-8 xl:mr-24 md:w-auto font-tt-demibold md:order-1 order-2">Currently working at the Department of Employment &amp; Workplace Relations, I deliver front end features with TypeScript and Vue.js and support API integrations using Java and SQL. I hold a Bachelor of Engineering (Software) from QUT and bring experience across enterprise systems, automation, and cloud-backed applications.</p>
+          <img class="w-full max-w-2xl h-auto object-cover object-center rounded-sm md:order-2 order-1" src={fun_image_3} alt="Bradley in a snowy mountain landscape"/>
         </div>
    </div>
   );

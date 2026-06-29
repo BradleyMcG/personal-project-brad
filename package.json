@@ -1,7 +1,8 @@
 {
-  "name": "personal_portfolio_2021",
+  "name": "personal-project-brad",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://BradleyMcG.github.io/personal-project-brad",
   "dependencies": {
     "@heroicons/react": "^1.0.2",
     "@testing-library/jest-dom": "^5.11.4",
@@ -16,7 +17,9 @@
     "start": "concurrently \"npm run start:css\" \"react-scripts start\"",
     "start:css": "tailwindcss -o src/tailwind.css --watch",
     "build": "npm run build:css && react-scripts build",
-    "build:css": "NODE_ENV=production tailwindcss -o src/tailwind.css -m",
+    "build:css": "tailwindcss -o src/tailwind.css -m",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -40,6 +43,7 @@
   },
   "devDependencies": {
     "concurrently": "^7.0.0",
+    "gh-pages": "^6.1.1",
     "tailwindcss": "^3.0.15"
   }
 }

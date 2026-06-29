@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/personal-project-brad/static/css/main.e93cc8db.css",
+    "main.js": "/personal-project-brad/static/js/main.417cbfea.js",
+    "static/media/lYwSYR0r.jpg": "/personal-project-brad/static/media/lYwSYR0r.fcf7f7bf81d58f23778d.jpg",
+    "static/media/iJonEttg.jpg": "/personal-project-brad/static/media/iJonEttg.6100c3aa9e420bed1db2.jpg",
+    "index.html": "/personal-project-brad/index.html",
+    "main.e93cc8db.css.map": "/personal-project-brad/static/css/main.e93cc8db.css.map",
+    "main.417cbfea.js.map": "/personal-project-brad/static/js/main.417cbfea.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e93cc8db.css",
+    "static/js/main.417cbfea.js"
+  ]
+}
